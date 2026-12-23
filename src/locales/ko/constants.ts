@@ -31,7 +31,7 @@ export const HOUR_WORD: { [word: string]: number } = {
 };
 
 export function parseHour(text: string): number {
-    if (/^\d+$/.test(text)) return parseInt(text);
+    if (/^\d+$/.test(text)) return Number.parseInt(text);
     return HOUR_WORD[text.replace(/\s/g, "")];
 }
 
